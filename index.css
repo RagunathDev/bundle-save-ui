@@ -45,3 +45,39 @@ body {
   font-size: 12px;
 }
 
+.dropselect {
+  margin-top: 10px;
+  padding-left: 25px;
+  display: none;
+}
+
+.plan.active .dropselect {
+  display: block;
+}
+
+.drop-header,
+.drop-row {
+  display: grid;
+  grid-template-columns: 40px 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.cart-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #ff6b81;
+  color: white;
+  border-radius: 6px;
+}
+.title{
+    text-align: center;
+}
