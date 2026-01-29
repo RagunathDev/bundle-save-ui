@@ -80,12 +80,10 @@ body {
 }
 .title{
     text-align: center;
-    display: inline;
+    width: 50%;
+     display: inline-block;
 }
 hr{
-    width: 25%; 
-    display: inline-block;
-}
-.textSet{
-margin-bottom: 30px;
+  width: 22%;
+  display: inline-block;
 }
