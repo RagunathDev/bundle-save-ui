@@ -15,6 +15,7 @@ A responsive bundle pricing UI built with HTML, CSS, and JavaScript.
 - Vanilla JavaScript
 
 ## Demo
+https://ragunathdev.github.io/bundle-save-ui/
 
 ## How to Run
-Open index.html in browser.
+Open index.html in browser. 
